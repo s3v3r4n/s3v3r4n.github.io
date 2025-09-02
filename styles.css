@@ -1,33 +1,37 @@
-* {
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+html {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-size: 16px; /** default font size, 1rem = 16px **/
     
 }
+
+
 
 body {
 
     height: 100vh;
     background-color: hsl(212, 45%, 89%);
-    font-family: Arial, Helvetica, sans-serif;
-
+    font-family: Outfit;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    margin: 0;
 
 }
 
 .card {
     display: flex;
     flex-direction: column;
-    width: 380px;
-    
-    padding: 15px;
-    gap: 30px;
+    max-width: 20rem;
+    gap: 1.3rem;  
+    padding: 1rem;
     background-color: white;
     text-align: center;
-    border-radius: 20px;
+    border-radius: 1rem;
     justify-content: center;
     
 }
@@ -35,18 +39,28 @@ body {
 
 
 .card img {
-    border-radius: 20px;
+    margin: 0 auto;
+    max-width: 18rem; 
+    border-radius: 1rem;
 }
 
 
 .card-text {
     display: flex;
     flex-direction: column;
-    padding: 0 20px;
-    gap: 20px;
+    gap: 1rem;
+    margin: 0 auto;
+    max-width: 15rem;
+}
+
+.card-text h2 {
+    font-size: 1.3rem;
+    margin: 0;
 }
 
 .card-text p {
     color: hsl(216, 15%, 48%);
-    font-size: 18px;
+    font-size: 0.9rem;
+    margin: 0;
+    margin-bottom: 2rem;
 }
